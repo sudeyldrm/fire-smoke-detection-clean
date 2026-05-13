@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Large raw video data
+data/video_raw/
+*.avi
+*.mp4
+*.mov
+
+# Temporary / debug outputs
+outputs/temp/
+outputs/debug/
+
+# Old unused experiments
+archive_old/
+
+# VS Code local settings
+.vscode/

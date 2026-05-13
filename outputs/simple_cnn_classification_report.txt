@@ -1,0 +1,14 @@
+Basit CNN Classification Report
+--------------------------------
+
+Sınıf sırası: ['fire', 'natural', 'smoke']
+
+              precision    recall  f1-score   support
+
+        fire     0.9613    0.7801    0.8613       191
+     natural     0.6721    0.9121    0.7739       182
+       smoke     0.8253    0.7026    0.7590       195
+
+    accuracy                         0.7958       568
+   macro avg     0.8196    0.7983    0.7981       568
+weighted avg     0.8219    0.7958    0.7982       568

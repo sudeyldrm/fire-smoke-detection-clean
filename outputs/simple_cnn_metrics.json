@@ -1,0 +1,37 @@
+{
+    "model_name": "Simple CNN",
+    "class_names": [
+        "fire",
+        "natural",
+        "smoke"
+    ],
+    "val_loss": 0.5286078453063965,
+    "val_accuracy": 0.7957746386528015,
+    "accuracy": 0.795774647887324,
+    "macro_precision": 0.8195521015759525,
+    "macro_recall": 0.7982522422312998,
+    "macro_f1": 0.7980557400921514,
+    "weighted_precision": 0.8219295352576521,
+    "weighted_recall": 0.795774647887324,
+    "weighted_f1": 0.7981635830776412,
+    "per_class": {
+        "fire": {
+            "precision": 0.9612903225806452,
+            "recall": 0.7801047120418848,
+            "f1": 0.861271676300578,
+            "support": 191
+        },
+        "natural": {
+            "precision": 0.6720647773279352,
+            "recall": 0.9120879120879121,
+            "f1": 0.7738927738927739,
+            "support": 182
+        },
+        "smoke": {
+            "precision": 0.8253012048192772,
+            "recall": 0.7025641025641025,
+            "f1": 0.7590027700831025,
+            "support": 195
+        }
+    }
+}
